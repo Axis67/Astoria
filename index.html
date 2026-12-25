@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Residencial Astoria — Master Suite en Las Playas, Acapulco. 4 recámaras, patio privado, hasta 12 huéspedes. Reserva directa por WhatsApp, sin intermediarios." />
+    <link rel="icon" href="data:," />
+    <title>Residencial Astoria — Master Suite en Acapulco</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <!-- ================= ENCABEZADO ================= -->
+    <header class="site-header" id="siteHeader">
+      <div class="wrap header-in">
+        <a class="brand" href="#inicio" aria-label="Residencial Astoria — inicio">
+          <img src="assets/logo-pagina.png" alt="Emblema de Residencial Astoria" width="46" height="46" />
+          <span>
+            <span class="brand-name">Residencial Astoria</span><br />
+            <span class="brand-sub">Acapulco</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Navegación principal">
+          <a href="#suite">La Suite</a>
+          <a href="#galeria">Galería</a>
+          <a href="#recorrido">Recorrido</a>
+          <a href="#amenidades">Amenidades</a>
+          <a href="#tarifas">Tarifas</a>
+          <a href="#mascotas">Mascotas</a>
+          <a href="#ubicacion">Ubicación</a>
+        </nav>
+        <a class="btn btn-wa header-cta" href="#reserva">Reservar</a>
+        <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileNav">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+      <nav class="mobile-nav" id="mobileNav" aria-label="Navegación móvil">
+        <div class="wrap">
+          <a href="#suite">La Suite</a>
+          <a href="#galeria">Galería</a>
+          <a href="#recorrido">Recorrido</a>
+          <a href="#amenidades">Amenidades</a>
+          <a href="#tarifas">Tarifas</a>
+          <a href="#mascotas">Mascotas</a>
+          <a href="#reglas">Reglas</a>
+          <a href="#ubicacion">Ubicación</a>
+          <a class="btn btn-wa" href="#reserva">Reservar</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- ================= HERO ================= -->
+      <section class="hero" id="inicio">
+        <div class="hero-media">
+          <img src="assets/hero-alberca-principal.jpg" alt="Alberca principal de Residencial Astoria reflejando las palmeras, con la bahía de Acapulco al fondo" fetchpriority="high" />
+        </div>
+        <div class="hero-in">
+          <p class="hero-eyebrow">Las Playas · Acapulco</p>
+          <h1>Residencial Astoria</h1>
+          <p class="hero-suite">Master Suite</p>
+          <p class="lead">Cuatro recámaras, un patio privado enorme y la bahía de Acapulco a unos pasos. Una sola propiedad en planta baja, pensada para familias y grupos de hasta 12 personas.</p>
+          <div class="hero-actions">
+            <a class="btn btn-wa" href="#reserva" data-wa>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.58 1.74-1.14.27-.56.27-1.04.19-1.14-.08-.1-.23-.16-.48-.28z"/></svg>
+              Reservas por WhatsApp
+            </a>
+            <a class="btn btn-ghost" href="#galeria">Ver la galería</a>
+          </div>
+          <div class="hero-facts">
+            <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 18v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6"/><path d="M3 18h18"/><path d="M7 10V8a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v2"/></svg> 4 recámaras</span>
+            <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg> Hasta 12 huéspedes</span>
+            <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg> Patio privado</span>
+            <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 12c2-2.5 4-2.5 6 0s4 2.5 6 0 4-2.5 6 0"/><path d="M2 18c2-2.5 4-2.5 6 0s4 2.5 6 0 4-2.5 6 0"/><path d="M2 6c2-2.5 4-2.5 6 0s4 2.5 6 0 4-2.5 6 0"/></svg> 2 albercas y jacuzzi</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= DATOS CLAVE ================= -->
+      <div class="facts-strip" aria-label="Datos clave de la Master Suite">
+        <div class="wrap facts-grid">
+          <div class="fact"><b>4</b><span>Recámaras</span></div>
+          <div class="fact"><b>12</b><span>Huéspedes máx.</span></div>
+          <div class="fact"><b>2</b><span>Baños completos</span></div>
+          <div class="fact"><b>2</b><span>Cocinetas equipadas</span></div>
+        </div>
+      </div>
+
+      <!-- ================= LA SUITE ================= -->
+      <section id="suite">
+        <div class="wrap suite-grid">
+          <div class="reveal">
+            <hr class="gold-rule" />
+            <h2>La Master Suite</h2>
+            <p>La Master Suite une dos departamentos —F03 y F04— en una sola propiedad, sin pared divisoria. Está en <b>planta baja, a nivel de piso y sin elevador</b>, con acceso directo a su patio privado.</p>
+            <p>Su estancia y su comedor son muy amplios, ideales para convivir todo el grupo junto. Cuenta con dos cocinetas equipadas, dos baños completos y cuatro recámaras, cada una con su propio carácter.</p>
+            <p>Es la casa de la familia en Acapulco desde hace años, cuidada directamente por sus dueños: aquí no hay intermediarios, la reserva y la atención son directas.</p>
+            <ul class="bed-list">
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg><span><b>3 camas matrimoniales</b> en las recámaras principales</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg><span><b>Literas y camas individuales</b> para los más jóvenes</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg><span><b>2 sofá cama matrimoniales</b> en la estancia</span></li>
+            </ul>
+          </div>
+          <figure class="suite-photo reveal">
+            <img src="assets/asset-1-interior/09-estancia-comedor.jpg" alt="Estancia y comedor amplios de la Master Suite" loading="lazy" />
+          </figure>
+        </div>
+      </section>
+
+      <!-- ================= GALERÍA ================= -->
+      <section class="alt" id="galeria">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <hr class="gold-rule" />
+            <h2>Galería</h2>
+            <p class="sec-sub">Fotografías reales de la Master Suite y de las áreas comunes de Residencial Astoria. Toca cualquier imagen para verla en grande.</p>
+          </div>
+          <div class="filters reveal" role="group" aria-label="Filtrar la galería">
+            <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">Todas</button>
+            <button class="filter-btn" type="button" data-filter="interior" aria-pressed="false">Interior de la Suite</button>
+            <button class="filter-btn" type="button" data-filter="exterior" aria-pressed="false">Exterior y amenidades</button>
+          </div>
+          <div class="gallery" id="gallery">
+            <figure class="g-item" data-cat="interior"><img src="assets/asset-1-interior/09-estancia-comedor.jpg" alt="Comedor y estancia de la Master Suite" loading="lazy" /><figcaption>Estancia y comedor</figcaption></figure>
+            <figure class="g-item" data-cat="interior"><img src="assets/asset-1-interior/06-comedor.jpg" alt="Comedor de la Master Suite" loading="lazy" /><figcaption>Comedor</figcaption></figure>
+            <figure class="g-item" data-cat="interior"><img src="assets/asset-1-interior/07-comedor-vista-amplia.jpg" alt="Vista amplia del comedor de la Master Suite" loading="lazy" /><figcaption>Comedor — vista amplia</figcaption></figure>
+            <figure class="g-item" data-cat="interior"><img src="assets/asset-1-interior/18-habitacion-matrimonial.jpg" alt="Recámara matrimonial con cama amplia" loading="lazy" /><figcaption>Recámara matrimonial</figcaption></figure>
+            <figure class="g-item" data-cat="exterior"><img src="assets/asset-2-exterior/3-jacuzzi-y-palapa.jpg" alt="Jacuzzi junto a la palapa" loading="lazy" /><figcaption>Jacuzzi y palapa</figcaption></figure>
+            <figure class="g-item" data-cat="interior"><img src="assets/asset-1-interior/16-habitacion-dos-camas.jpg" alt="Recámara con dos camas" loading="lazy" /><figcaption>Recámara dos camas</figcaption></figure>
+            <figure class="g-item" data-cat="interior"><img src="assets/asset-1-interior/14-habitacion-litera.jpg" alt="Recámara con literas" loading="lazy" /><figcaption>Recámara con literas</figcaption></figure>
+            <figure class="g-item" data-cat="interior"><img src="assets/asset-1-interior/05-habitacion-azul-ventana.jpg" alt="Recámara con ventana" loading="lazy" /><figcaption>Recámara con ventana</figcaption></figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= RECORRIDO EN VIDEO ================= -->
+      <section class="navy" id="recorrido">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <hr class="gold-rule" />
+            <h2>Recorrido en video</h2>
+            <p class="sec-sub">La bahía, las albercas, el jacuzzi, la palapa y los jardines de Residencial Astoria, tal como son.</p>
+          </div>
+          <div class="video-grid">
+            <div class="video-card reveal">
+              <video controls preload="none" poster="assets/hero-alberca-principal.jpg" playsinline>
+                <source src="assets/asset-2-exterior/video-exterior-astoria-landing.mp4" type="video/mp4" />
+                Tu navegador no puede reproducir este video.
+              </video>
+              <div class="v-cap">
+                <h3>Exterior y áreas comunes</h3>
+                <p>Recorrido de 48 segundos por la bahía, la alberca, el jacuzzi, la palapa, la terraza y los jardines.</p>
+              </div>
+            </div>
+            <div class="video-card reveal">
+              <video controls preload="none" poster="assets/poster-video-areas-comunes.jpg" playsinline>
+                <source src="assets/asset-2-exterior/video-areas-comunes-astoria.mp4" type="video/mp4" />
+                Tu navegador no puede reproducir este video.
+              </video>
+              <div class="v-cap">
+                <h3>Áreas comunes del condominio</h3>
+                <p>El recorrido completo por las áreas comunes de Astoria Residences.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= AMENIDADES ================= -->
+      <section id="amenidades">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <hr class="gold-rule" />
+            <h2>Lo que incluye tu estancia</h2>
+            <p class="sec-sub">La Master Suite y las áreas comunes del condominio, listas para que solo te preocupes por descansar.</p>
+          </div>
+          <div class="amen-grid">
+            <div class="amen reveal">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h18M5 10V7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v3"/><path d="M4 10v9M20 10v9M4 15h16"/></svg>
+              <h3>Cocinetas equipadas</h3><p>Dos cocinetas con lo necesario para cocinar en casa, y frigobar.</p>
+            </div>
+            <div class="amen reveal">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5.6 5.6l12.8 12.8M3 12h18M5.6 18.4L18.4 5.6"/></svg>
+              <h3>Aire acondicionado</h3><p>Clima en las recámaras para dormir fresco toda la noche.</p>
+            </div>
+            <div class="amen reveal">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="12" rx="2"/><path d="M9 21h6"/></svg>
+              <h3>Pantallas con internet</h3><p>Televisores con conexión para tus plataformas favoritas.</p>
+            </div>
+            <div class="amen reveal">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 9a15 15 0 0 1 19 0M5.5 12.5a10.5 10.5 0 0 1 13 0M8.6 16a6 6 0 0 1 6.8 0"/><circle cx="12" cy="19.4" r="1" fill="currentColor"/></svg>
+              <h3>Wi-Fi</h3><p>Internet inalámbrico en toda la propiedad.</p>
+            </div>
+            <div class="amen reveal">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12c2-2.5 4-2.5 6 0s4 2.5 6 0 4-2.5 6 0"/><path d="M2 18c2-2.5 4-2.5 6 0s4 2.5 6 0 4-2.5 6 0"/><path d="M7 6a5 5 0 0 1 10 0"/></svg>
+              <h3>2 albercas</h3><p>Abiertas todos los días de 8:00 a 23:00 h.</p>
+            </div>
+            <div class="amen reveal">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+              <h3>Jacuzzi y palapa</h3><p>Para cerrar el día frente a la bahía.</p>
+            </div>
+            <div class="amen reveal">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c-4-3.5-6-6.6-6-10a6 6 0 0 1 12 0c0 3.4-2 6.5-6 10z" opacity="0"/><path d="M11 20c-4.5-1.5-7-5-7-10V4h6c4 0 7 3 7 7 0 5-2.5 7.5-6 9z"/><path d="M11 20c0-6 2-10 6-13"/></svg>
+              <h3>Jardines y patio privado</h3><p>Áreas verdes del condominio y un patio enorme solo para tu grupo.</p>
+            </div>
+            <div class="amen reveal">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V8.5A2.5 2.5 0 0 1 6.5 6h11A2.5 2.5 0 0 1 20 8.5V19"/><path d="M2 19h20"/><path d="M9 10h6v4H9z"/></svg>
+              <h3>Restaurante</h3><p>Restaurante dentro del condominio para comer sin salir.</p>
+            </div>
+            <div class="amen reveal">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 16l1.5-5.5A2 2 0 0 1 8.4 9h7.2a2 2 0 0 1 1.9 1.5L19 16"/><path d="M3 16h18v4h-2.5M3 20h2.5"/><circle cx="7.5" cy="20" r="1.6"/><circle cx="16.5" cy="20" r="1.6"/></svg>
+              <h3>2 estacionamientos</h3><p>Dos cajones incluidos para tu grupo.</p>
+            </div>
+            <div class="amen reveal">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6z"/><path d="M9.5 12l2 2 3.5-4"/></svg>
+              <h3>Seguridad 24 h</h3><p>Vigilancia permanente en el condominio.</p>
+            </div>
+            <div class="amen reveal">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="5" r="2"/><circle cx="18" cy="7" r="2"/><circle cx="4.5" cy="9" r="1.8"/><path d="M11 10c2.8 0 5.5 2.4 5.5 5.2 0 2-1.5 3.3-3.4 3.3-1.2 0-1.9-.5-3-.5s-1.9.6-3 .6c-1.7 0-3-1.2-3-3C4.1 12.6 8.2 10 11 10z"/></svg>
+              <h3>Pet Park</h3><p>Área para mascotas dentro del condominio.</p>
+            </div>
+            <div class="amen reveal">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.6L18.5 9l-4.7 1.4L12 15l-1.8-4.6L5.5 9l4.7-1.4z"/><path d="M18.5 15.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg>
+              <h3>Limpieza incluida</h3><p>A la entrada y a la salida de tu estancia.</p>
+            </div>
+          </div>
+          <div class="stay-notes reveal">
+            <span><b>Check-in</b> 13:00 h</span>
+            <span><b>Check-out</b> 12:00 h</span>
+            <span><b>Albercas</b> 8:00 – 23:00 h</span>
+            <span><b>Planta baja</b> a nivel de piso, sin elevador</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= TARIFAS ================= -->
+      <section class="alt" id="tarifas">
+        <div class="wrap">
+          <div class="sec-head center reveal">
+            <hr class="gold-rule" />
+            <h2>Tarifas por temporada</h2>
+            <p class="sec-sub">Precios por noche en pesos mexicanos, para toda la Master Suite (hasta 12 huéspedes).</p>
+          </div>
+          <div class="rates">
+            <article class="rate featured reveal">
+              <span class="tag">Todo incluido</span>
+              <h3>Temporada alta</h3>
+              <p class="price">$6,000</p>
+              <p class="per">MXN por noche</p>
+              <ul>
+                <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Semana Santa</li>
+                <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Navidad y Año Nuevo</li>
+                <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Tarifa todo incluido</li>
+              </ul>
+              <a class="btn btn-gold" href="#reserva" data-wa>Consultar fechas</a>
+            </article>
+            <article class="rate reveal">
+              <h3>Temporada normal</h3>
+              <p class="price">$4,000</p>
+              <p class="per">MXN por noche</p>
+              <ul>
+                <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>El resto del año, incluido el verano</li>
+                <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Estancia mínima de 2 noches</li>
+              </ul>
+              <a class="btn btn-outline" href="#reserva" data-wa>Consultar fechas</a>
+            </article>
+            <article class="rate reveal">
+              <h3>Temporada baja</h3>
+              <p class="price">$3,500</p>
+              <p class="per">MXN por noche</p>
+              <ul>
+                <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Las semanas más tranquilas del año</li>
+                <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Ideal para escapadas entre semana</li>
+              </ul>
+              <a class="btn btn-outline" href="#reserva" data-wa>Consultar fechas</a>
+            </article>
+          </div>
+          <p class="rates-note reveal">Toda reserva en firme se aparta con <b>una noche de anticipo</b>. Grupos de más de 8 huéspedes: depósito de $4,000 MXN.</p>
+        </div>
+      </section>
+
+      <!-- ================= PET FRIENDLY ================= -->
+      <section id="mascotas">
+        <div class="wrap pet-grid">
+          <figure class="pet-photo reveal">
+            <img src="assets/patio-privado.jpg" alt="Patio privado de la Master Suite, amplio y cercado" loading="lazy" />
+          </figure>
+          <div class="reveal">
+            <hr class="gold-rule" />
+            <h2>Tu mascota también viene</h2>
+            <p>Somos pet friendly: tu perrito es bienvenido en la Master Suite y el condominio cuenta con <b>Pet Park</b> para que también disfrute las vacaciones. La tarifa es única por estancia, según su tamaño:</p>
+            <div class="pet-tiers">
+              <div class="pet-tier"><span><b>Perrito chico</b><small>Tarifa única por estancia</small></span><span class="amt">$1,000</span></div>
+              <div class="pet-tier"><span><b>Perrito mediano</b><small>Tarifa única por estancia</small></span><span class="amt">$2,000</span></div>
+              <div class="pet-tier"><span><b>Perrito grande</b><small>Tarifa única por estancia</small></span><span class="amt">$3,000</span></div>
+            </div>
+            <p style="margin-top:1.2rem">Además se deja una <b>fianza por daños</b> en la misma escala según el tamaño de tu mascota, reembolsable al salir si todo queda en orden.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= REGLAS ================= -->
+      <section class="alt" id="reglas">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <hr class="gold-rule" />
+            <h2>Reglas básicas de la casa</h2>
+            <p class="sec-sub">Pocas y claras, para que tu estancia —y la de todos— sea tranquila.</p>
+          </div>
+          <ul class="rules reveal">
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg><span><b>Capacidad máxima: 12 personas</b> dentro de la propiedad, sin excepción.</span></li>
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg><span><b>Reserva en firme:</b> se aparta con una noche de anticipo.</span></li>
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg><span><b>Depósito de $4,000 MXN</b> únicamente para grupos de más de 8 huéspedes.</span></li>
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg><span><b>Cancelación sin devolución:</b> al apartar tus fechas, quedan bloqueadas para ti.</span></li>
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg><span><b>No fumar</b> dentro de la propiedad.</span></li>
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg><span><b>No se aceptan visitas:</b> solo entran los huéspedes registrados.</span></li>
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg><span><b>Fiestas y celebraciones</b> solo en el patio y solo para huéspedes registrados.</span></li>
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg><span><b>Horarios:</b> check-in 13:00 h · check-out 12:00 h · albercas 8:00 a 23:00 h.</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ================= UBICACIÓN ================= -->
+      <section id="ubicacion">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <hr class="gold-rule" />
+            <h2>Ubicación</h2>
+            <p class="sec-sub">En Las Playas, la zona tradicional de Acapulco, con la bahía a unos pasos del condominio.</p>
+          </div>
+          <div class="loc-grid">
+            <div class="loc-card reveal">
+              <h3 style="margin-bottom:1rem">Residencial Astoria</h3>
+              <address>
+                La Suiza 24, Col. Las Playas<br />
+                Acapulco de Juárez, Guerrero<br />
+                C.P. 39390, México
+              </address>
+              <p>La Master Suite está en planta baja, a nivel de piso: llegas y entras directo, sin elevador ni escaleras.</p>
+              <a class="btn btn-gold" href="https://www.google.com/maps/search/?api=1&amp;query=La+Suiza+24,+Las+Playas,+Acapulco,+Guerrero+39390" target="_blank" rel="noopener">Cómo llegar</a>
+            </div>
+            <div class="map-frame reveal">
+              <iframe title="Mapa: Residencial Astoria, La Suiza 24, Las Playas, Acapulco" src="https://www.google.com/maps?q=La%20Suiza%2024%2C%20Las%20Playas%2C%20Acapulco%2C%20Guerrero%2039390&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= RESERVA ================= -->
+      <section class="navy" id="reserva">
+        <div class="wrap">
+          <div class="reserva-box reveal">
+            <hr class="gold-rule" style="margin-inline:auto" />
+            <h2>Reserva directo, sin intermediarios</h2>
+            <p>Escríbenos por WhatsApp con tus fechas y el número de huéspedes. Te confirmamos disponibilidad y tu reserva queda en firme con una noche de anticipo.</p>
+            <!-- El enlace de WhatsApp se conecta al definir el número oficial de reservas (junto con el dominio). -->
+            <a class="btn btn-wa" href="#" data-wa aria-label="Reservas por WhatsApp">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.58 1.74-1.14.27-.56.27-1.04.19-1.14-.08-.1-.23-.16-.48-.28z"/></svg>
+              Reservas por WhatsApp
+            </a>
+          </div>
+          <div class="reserva-steps">
+            <div class="step reveal">
+              <span class="num">1</span>
+              <h3>Consulta tus fechas</h3>
+              <p>Mándanos un WhatsApp con las fechas de tu viaje y cuántos vienen.</p>
+            </div>
+            <div class="step reveal">
+              <span class="num">2</span>
+              <h3>Aparta con una noche</h3>
+              <p>Tu reserva queda en firme con el anticipo de una noche y tus días se bloquean en la agenda.</p>
+            </div>
+            <div class="step reveal">
+              <span class="num">3</span>
+              <h3>Llega y disfruta</h3>
+              <p>Check-in a las 13:00 h. La suite te espera limpia y lista, con atención directa de los dueños.</p>
+            </div>
+          </div>
+          <!-- Bloque previsto para conectar la agenda de Google de Astoria (disponibilidad en vivo). -->
+          <div class="avail reveal" id="disponibilidad">
+            <h3>
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+              Disponibilidad
+            </h3>
+            <p>La ocupación de la Master Suite se lleva en una sola agenda: cada reserva confirmada bloquea sus días de inmediato. Para saber si tus fechas están libres, consúltanos por WhatsApp y te confirmamos al momento.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= PIE ================= -->
+    <footer>
+      <div class="wrap">
+        <div class="foot-grid">
+          <div>
+            <div class="foot-brand">
+              <img src="assets/logo-pagina.png" alt="Emblema de Residencial Astoria" width="58" height="58" />
+              <span>
+                <span class="n">Residencial Astoria</span><br />
+                <span class="s">Master Suite · Acapulco</span>
+              </span>
+            </div>
+            <p style="margin-top:1.1rem; max-width:22rem">Renta vacacional directa con los propietarios, en Las Playas, Acapulco. Sin intermediarios.</p>
+          </div>
+          <div>
+            <h3>Explora</h3>
+            <nav aria-label="Enlaces del pie de página">
+              <a href="#suite">La Suite</a>
+              <a href="#galeria">Galería</a>
+              <a href="#tarifas">Tarifas</a>
+              <a href="#mascotas">Mascotas</a>
+              <a href="#reglas">Reglas</a>
+              <a href="#reserva">Reserva</a>
+            </nav>
+          </div>
+          <div>
+            <h3>Dirección</h3>
+            <address>
+              La Suiza 24, Col. Las Playas<br />
+              Acapulco de Juárez, Guerrero<br />
+              C.P. 39390, México
+            </address>
+          </div>
+        </div>
+        <div class="foot-legal">
+          <span>Residencial Astoria · Grupo BUSACOR</span>
+          <span>© 2026 Residencial Astoria. Todos los derechos reservados.</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ================= LIGHTBOX ================= -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visor de fotografías">
+      <button class="lb-btn lb-close" id="lbClose" aria-label="Cerrar visor">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <button class="lb-btn lb-prev" id="lbPrev" aria-label="Foto anterior">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>
+      </button>
+      <button class="lb-btn lb-next" id="lbNext" aria-label="Foto siguiente">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>
+      </button>
+      <div class="lb-stage"><img id="lbImg" alt="" /></div>
+      <p class="lb-cap" id="lbCap"></p>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
