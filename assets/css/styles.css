@@ -12,6 +12,8 @@
         --navy: #0c2b36;
         --gold: #b99256;
         --gold-soft: #d9c08a;
+        --lang-active-bg: #0a4a56;
+        --lang-active-fg: #ffffff;
         --wa: #1faa55;
         --wa-deep: #178a43;
         --shadow: 0 18px 45px rgba(12, 43, 54, .14);
@@ -32,6 +34,8 @@
           --navy: #071a21;
           --gold: #cfa964;
           --gold-soft: #a8843f;
+          --lang-active-bg: #7fd1da;
+          --lang-active-fg: #071a21;
           --shadow: 0 18px 45px rgba(0, 0, 0, .45);
           --header-bg: rgba(10, 32, 41, .92);
         }
@@ -319,3 +323,35 @@
         .g-item img { transition: none; }
       }
     
+
+      /* ============ Selector de idioma (Google Translate) ============ */
+      .lang-switcher {
+        display: inline-flex; align-items: center; gap: 2px; flex: none;
+        background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 3px;
+      }
+      .lang-switcher svg { color: var(--gold); margin: 0 .15rem 0 .45rem; flex: none; }
+      .lang-btn {
+        border: 0; background: transparent; color: var(--ink); cursor: pointer;
+        font-family: "Jost", sans-serif; font-size: .86rem; font-weight: 600; letter-spacing: .06em;
+        min-height: 38px; min-width: 42px; padding: .35rem .55rem; border-radius: 999px; line-height: 1;
+      }
+      .lang-btn:hover { color: var(--turq); }
+      .lang-btn[aria-pressed="true"] { background: var(--lang-active-bg); color: var(--lang-active-fg); }
+      .lang-btn[aria-pressed="true"]:hover { color: var(--lang-active-fg); }
+      @media (max-width: 560px) {
+        .header-in { gap: .55rem; }
+        .brand .brand-name { font-size: 1rem; }
+        .brand .brand-sub { font-size: .62rem; letter-spacing: .2em; }
+        .brand img { width: 38px; height: 38px; }
+        .lang-switcher svg { display: none; }
+        .lang-btn { min-width: 36px; min-height: 36px; padding: .3rem .42rem; font-size: .8rem; }
+      }
+      /* Widget de Google Translate: oculto, lo controlan los botones ES · EN · FR.
+         Se deja fuera de pantalla (no display:none) para que su <select> exista y responda. */
+      .gt-hidden { position: absolute !important; left: -9999px !important; top: auto !important; width: 1px !important; height: 1px !important; overflow: hidden !important; opacity: 0 !important; pointer-events: none !important; }
+      .goog-te-banner-frame.skiptranslate, .goog-te-banner-frame, iframe.goog-te-banner-frame { display: none !important; visibility: hidden !important; }
+      body { top: 0 !important; }
+      .skiptranslate iframe { display: none !important; }
+      .goog-tooltip, .goog-tooltip:hover { display: none !important; }
+      .goog-text-highlight { background-color: transparent !important; border: none !important; box-shadow: none !important; }
+      .goog-te-gadget { font-size: 0 !important; }

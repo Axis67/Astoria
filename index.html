@@ -32,6 +32,13 @@
           <a href="#mascotas">Mascotas</a>
           <a href="#ubicacion">Ubicación</a>
         </nav>
+        <div class="lang-switcher notranslate" translate="no" role="group" aria-label="Idioma — Language — Langue">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg>
+          <button class="lang-btn" type="button" data-lang-btn="es" aria-pressed="true" aria-label="Español" title="Español">ES</button>
+          <button class="lang-btn" type="button" data-lang-btn="en" aria-pressed="false" aria-label="English" title="English">EN</button>
+          <button class="lang-btn" type="button" data-lang-btn="fr" aria-pressed="false" aria-label="Français" title="Français">FR</button>
+        </div>
+        <div id="google_translate_element" class="gt-hidden" aria-hidden="true"></div>
         <a class="btn btn-wa header-cta" href="#reserva">Reservar</a>
         <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileNav">
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -452,5 +459,103 @@
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
     <script src="assets/js/main.js"></script>
+    <!-- ============ Traducción automática: Google Translate Element ============
+         La página original está en español. Los botones ES · EN · FR del encabezado
+         accionan el <select> oficial del widget (oculto) para traducir toda la
+         página a inglés o francés sin recargarla. -->
+    <script>
+      window.googleTranslateElementInit = function () {
+        if (!window.google || !google.translate || !google.translate.TranslateElement) return;
+        new google.translate.TranslateElement({
+          pageLanguage: "es",
+          includedLanguages: "es,en,fr",
+          layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+          autoDisplay: false
+        }, "google_translate_element");
+      };
+    </script>
+    <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    <script>
+      (function () {
+        "use strict";
+        var langBtns = Array.prototype.slice.call(document.querySelectorAll("[data-lang-btn]"));
+        if (!langBtns.length) return;
+        var currentLang = "es";
+
+        /* Si Google ya dejó la página traducida (cookie googtrans), refleja ese idioma. */
+        var m = document.cookie.match(/googtrans=\/[^\/]+\/(en|fr|es)/);
+        if (m) currentLang = m[1];
+
+        function setActive(lang) {
+          currentLang = lang;
+          langBtns.forEach(function (b) {
+            b.setAttribute("aria-pressed", b.getAttribute("data-lang-btn") === lang ? "true" : "false");
+          });
+          document.documentElement.setAttribute("lang", lang);
+        }
+        setActive(currentLang);
+
+        function setCookie(lang) {
+          try {
+            if (lang === "es") {
+              document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/";
+              document.cookie = "googtrans=/es/es; path=/";
+            } else {
+              document.cookie = "googtrans=/es/" + lang + "; path=/";
+            }
+          } catch (e) { /* sin cookies, el <select> del widget sigue traduciendo en la sesión */ }
+        }
+
+        function fireChange(sel) {
+          var ev;
+          try { ev = new Event("change", { bubbles: true }); }
+          catch (e) { ev = document.createEvent("HTMLEvents"); ev.initEvent("change", true, false); }
+          sel.dispatchEvent(ev);
+        }
+
+        function applyViaWidget(lang, tries) {
+          var sel = document.querySelector("select.goog-te-combo");
+          if (sel) {
+            var target = lang;
+            var has = Array.prototype.some.call(sel.options, function (o) { return o.value === target; });
+            if (!has && lang === "es") target = "";
+            if (sel.value !== target) { sel.value = target; fireChange(sel); }
+            else if (lang !== "es") { fireChange(sel); }
+            return true;
+          }
+          if (tries > 0) {
+            setTimeout(function () { applyViaWidget(lang, tries - 1); }, 250);
+            return false;
+          }
+          if (window.__astoriaToast) {
+            window.__astoriaToast("El traductor automático de Google todavía está cargando. Inténtalo de nuevo en unos segundos. / The Google translator is still loading. / Le traducteur Google charge encore.");
+          }
+          return false;
+        }
+
+        langBtns.forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            var lang = btn.getAttribute("data-lang-btn");
+            if (lang === currentLang && lang === "es") return;
+            var prev = currentLang;
+            setActive(lang);
+            setCookie(lang);
+            var ok = applyViaWidget(lang, 20);
+            /* Volver al español original: si el widget no revierte en la sesión,
+               se recarga la página ya sin la cookie de traducción. */
+            if (lang === "es" && prev !== "es") {
+              setTimeout(function () {
+                var sel = document.querySelector("select.goog-te-combo");
+                if (!sel || (sel.value && sel.value !== "es")) {
+                  try { document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/"; } catch (e) {}
+                  window.location.reload();
+                }
+              }, 900);
+            }
+            return ok;
+          });
+        });
+      })();
+    </script>
   </body>
 </html>
