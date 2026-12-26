@@ -355,3 +355,22 @@
       .goog-tooltip, .goog-tooltip:hover { display: none !important; }
       .goog-text-highlight { background-color: transparent !important; border: none !important; box-shadow: none !important; }
       .goog-te-gadget { font-size: 0 !important; }
+
+/* ===== Otras opciones (deptos y lofts) ===== */
+/* ============ Otras opciones ============ */
+      .options-grid { display: grid; gap: 1.2rem; }
+.options-grid { grid-template-columns: 1fr 1fr; }
+.option-card {
+        background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 2rem 1.8rem; display: flex; flex-direction: column;
+      }
+.option-card .option-eyebrow {
+        font-size: .78rem; letter-spacing: .18em; text-transform: uppercase; font-weight: 600;
+        color: var(--gold); margin-bottom: .7rem;
+      }
+.option-card h3 { font-size: 1.55rem; margin-bottom: .6rem; }
+.option-card p { color: var(--ink-soft); margin-bottom: 1rem; }
+.option-card p b { color: var(--ink); font-weight: 500; }
+.option-card .btn { margin-top: auto; align-self: flex-start; }
+.options-note { margin-top: 1.4rem; text-align: center; color: var(--ink-soft); font-size: .98rem; }
+@media (min-width: 820px) { .options-grid { grid-template-columns: 1fr 1fr; } }
