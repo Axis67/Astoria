@@ -39,7 +39,6 @@
           <button class="lang-btn" type="button" data-lang-btn="en" aria-pressed="false" aria-label="English" title="English">EN</button>
           <button class="lang-btn" type="button" data-lang-btn="fr" aria-pressed="false" aria-label="Français" title="Français">FR</button>
         </div>
-        <div id="google_translate_element" class="gt-hidden" aria-hidden="true"></div>
         <a class="btn btn-wa header-cta" href="#reserva">Reservar</a>
         <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileNav">
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -143,7 +142,7 @@
               </div>
             </div>
             <div class="video-card reveal">
-              <video controls preload="metadata" poster="assets/poster-video-promocional.jpg" playsinline style="aspect-ratio: 9 / 16;">
+              <video class="v-vertical" controls preload="metadata" poster="assets/poster-video-promocional.jpg" playsinline>
                 <source src="assets/asset-2-exterior/video-promocional.mp4" type="video/mp4" />
                 Tu navegador no puede reproducir este video.
               </video>
@@ -152,7 +151,7 @@
                 <p>Celebra la Navidad frente a la bahía de Acapulco, en Astoria Residences.</p>
               </div>
             </div>
-            <div class="video-card reveal" style="grid-column: 1 / -1;">
+            <div class="video-card reveal" style="grid-column: 1 / -1; max-width: 840px; width: 100%; margin-inline: auto;">
               <video controls preload="metadata" poster="assets/poster-video-areas-comunes.jpg" playsinline>
                 <source src="assets/asset-2-exterior/video-areas-comunes-astoria-editado.mp4" type="video/mp4" />
                 Tu navegador no puede reproducir este video.
@@ -504,102 +503,35 @@
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
     <script src="assets/js/main.js"></script>
-    <!-- ============ Traducción automática: Google Translate Element ============
+    <!-- ============ Traducción automática: Google Translate ============
          La página original está en español. Los botones ES · EN · FR del encabezado
-         accionan el <select> oficial del widget (oculto) para traducir toda la
-         página a inglés o francés sin recargarla. -->
-    <script>
-      window.googleTranslateElementInit = function () {
-        if (!window.google || !google.translate || !google.translate.TranslateElement) return;
-        new google.translate.TranslateElement({
-          pageLanguage: "es",
-          includedLanguages: "es,en,fr",
-          layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
-          autoDisplay: false
-        }, "google_translate_element");
-      };
-    </script>
-    <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+         abren la página a través del traductor automático de Google
+         (dominio translate.goog), que entrega toda la página ya traducida. -->
     <script>
       (function () {
         "use strict";
+        var CANON = "https://residencialastoria.com/";
         var langBtns = Array.prototype.slice.call(document.querySelectorAll("[data-lang-btn]"));
         if (!langBtns.length) return;
+        var onProxy = /(^|\.)translate\.goog$/.test(location.hostname);
         var currentLang = "es";
-
-        /* Si Google ya dejó la página traducida (cookie googtrans), refleja ese idioma. */
-        var m = document.cookie.match(/googtrans=\/[^\/]+\/(en|fr|es)/);
-        if (m) currentLang = m[1];
-
-        function setActive(lang) {
-          currentLang = lang;
-          langBtns.forEach(function (b) {
-            b.setAttribute("aria-pressed", b.getAttribute("data-lang-btn") === lang ? "true" : "false");
-          });
-          document.documentElement.setAttribute("lang", lang);
+        if (onProxy) {
+          var m = location.search.match(/[?&]_x_tr_tl=(en|fr)/);
+          if (m) currentLang = m[1];
         }
-        setActive(currentLang);
-
-        function setCookie(lang) {
-          try {
-            if (lang === "es") {
-              document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/";
-              document.cookie = "googtrans=/es/es; path=/";
-            } else {
-              document.cookie = "googtrans=/es/" + lang + "; path=/";
-            }
-          } catch (e) { /* sin cookies, el <select> del widget sigue traduciendo en la sesión */ }
+        function proxyUrl(lang) {
+          return "https://residencialastoria-com.translate.goog/?_x_tr_sl=es&_x_tr_tl=" + lang + "&_x_tr_hl=" + lang + (location.hash || "");
         }
-
-        function fireChange(sel) {
-          var ev;
-          try { ev = new Event("change", { bubbles: true }); }
-          catch (e) { ev = document.createEvent("HTMLEvents"); ev.initEvent("change", true, false); }
-          sel.dispatchEvent(ev);
-        }
-
-        function applyViaWidget(lang, tries) {
-          var sel = document.querySelector("select.goog-te-combo");
-          if (sel) {
-            var target = lang;
-            var has = Array.prototype.some.call(sel.options, function (o) { return o.value === target; });
-            if (!has && lang === "es") target = "";
-            if (sel.value !== target) { sel.value = target; fireChange(sel); }
-            else if (lang !== "es") { fireChange(sel); }
-            return true;
-          }
-          if (tries > 0) {
-            setTimeout(function () { applyViaWidget(lang, tries - 1); }, 250);
-            return false;
-          }
-          if (window.__astoriaToast) {
-            window.__astoriaToast("El traductor automático de Google todavía está cargando. Inténtalo de nuevo en unos segundos. / The Google translator is still loading. / Le traducteur Google charge encore.");
-          }
-          return false;
-        }
-
-        langBtns.forEach(function (btn) {
-          btn.addEventListener("click", function () {
-            var lang = btn.getAttribute("data-lang-btn");
-            if (lang === currentLang && lang === "es") return;
-            var prev = currentLang;
-            setActive(lang);
-            setCookie(lang);
-            var ok = applyViaWidget(lang, 20);
-            /* Volver al español original: si el widget no revierte en la sesión,
-               se recarga la página ya sin la cookie de traducción. */
-            if (lang === "es" && prev !== "es") {
-              setTimeout(function () {
-                var sel = document.querySelector("select.goog-te-combo");
-                if (!sel || (sel.value && sel.value !== "es")) {
-                  try { document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/"; } catch (e) {}
-                  window.location.reload();
-                }
-              }, 900);
-            }
-            return ok;
+        langBtns.forEach(function (b) {
+          var l = b.getAttribute("data-lang-btn");
+          b.setAttribute("aria-pressed", l === currentLang ? "true" : "false");
+          b.addEventListener("click", function () {
+            if (l === currentLang) return;
+            if (l === "es") { location.href = CANON + (location.hash || ""); }
+            else { location.href = proxyUrl(l); }
           });
         });
+        document.documentElement.setAttribute("lang", currentLang);
       })();
     </script>
   </body>
