@@ -25,9 +25,9 @@
         </a>
         <nav class="main-nav" aria-label="Navegación principal">
           <a href="#suite">La Suite</a>
+          <a href="#recorrido">Recorrido</a>
           <a href="#opciones">Otras opciones</a>
           <a href="#galeria">Galería</a>
-          <a href="#recorrido">Recorrido</a>
           <a href="#amenidades">Amenidades</a>
           <a href="#tarifas">Tarifas</a>
           <a href="#mascotas">Mascotas</a>
@@ -48,9 +48,9 @@
       <nav class="mobile-nav" id="mobileNav" aria-label="Navegación móvil">
         <div class="wrap">
           <a href="#suite">La Suite</a>
+          <a href="#recorrido">Recorrido</a>
           <a href="#opciones">Otras opciones</a>
           <a href="#galeria">Galería</a>
-          <a href="#recorrido">Recorrido</a>
           <a href="#amenidades">Amenidades</a>
           <a href="#tarifas">Tarifas</a>
           <a href="#mascotas">Mascotas</a>
@@ -65,7 +65,7 @@
       <!-- ================= HERO ================= -->
       <section class="hero" id="inicio">
         <div class="hero-media">
-          <img src="assets/hero-alberca-principal.jpg" alt="Alberca principal de Residencial Astoria reflejando las palmeras, con la bahía de Acapulco al fondo" fetchpriority="high" />
+          <img src="assets/hero-alberca-principal-hd.jpg" srcset="assets/hero-alberca-principal.jpg 1080w, assets/hero-alberca-principal-hd.jpg 2160w" sizes="100vw" width="2160" height="1834" alt="Alberca principal de Residencial Astoria reflejando las palmeras, con la bahía de Acapulco al fondo" fetchpriority="high" />
         </div>
         <div class="hero-in">
           <p class="hero-eyebrow">Las Playas · Acapulco</p>
@@ -78,6 +78,10 @@
               Reservas por WhatsApp
             </a>
             <a class="btn btn-ghost" href="#galeria">Ver la galería</a>
+            <a class="btn btn-ghost" href="#recorrido">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
+              Ver el recorrido en video
+            </a>
           </div>
           <div class="hero-facts">
             <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 18v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6"/><path d="M3 18h18"/><path d="M7 10V8a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v2"/></svg> 4 recámaras</span>
@@ -116,6 +120,39 @@
           <figure class="suite-photo reveal">
             <img src="assets/asset-1-interior/09-estancia-comedor.jpg" alt="Estancia y comedor amplios de la Master Suite" loading="lazy" />
           </figure>
+        </div>
+      </section>
+
+      <!-- ================= RECORRIDO EN VIDEO ================= -->
+      <section class="navy" id="recorrido">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <hr class="gold-rule" />
+            <h2>Recorrido en video</h2>
+            <p class="sec-sub">La bahía, las albercas, el jacuzzi, la palapa y los jardines de Residencial Astoria, tal como son.</p>
+          </div>
+          <div class="video-grid">
+            <div class="video-card reveal">
+              <video controls preload="metadata" poster="assets/hero-alberca-principal-hd.jpg" playsinline>
+                <source src="assets/asset-2-exterior/video-exterior-astoria-landing.mp4" type="video/mp4" />
+                Tu navegador no puede reproducir este video.
+              </video>
+              <div class="v-cap">
+                <h3>Exterior y áreas comunes</h3>
+                <p>Recorrido de 48 segundos por la bahía, la alberca, el jacuzzi, la palapa, la terraza y los jardines.</p>
+              </div>
+            </div>
+            <div class="video-card reveal">
+              <video controls preload="metadata" poster="assets/poster-video-areas-comunes.jpg" playsinline>
+                <source src="assets/asset-2-exterior/video-areas-comunes-astoria.mp4" type="video/mp4" />
+                Tu navegador no puede reproducir este video.
+              </video>
+              <div class="v-cap">
+                <h3>Áreas comunes del condominio</h3>
+                <p>El recorrido completo por las áreas comunes de Astoria Residences.</p>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -170,39 +207,6 @@
             <figure class="g-item" data-cat="interior"><img src="assets/asset-1-interior/16-habitacion-dos-camas.jpg" alt="Recámara con dos camas" loading="lazy" /><figcaption>Recámara dos camas</figcaption></figure>
             <figure class="g-item" data-cat="interior"><img src="assets/asset-1-interior/14-habitacion-litera.jpg" alt="Recámara con literas" loading="lazy" /><figcaption>Recámara con literas</figcaption></figure>
             <figure class="g-item" data-cat="interior"><img src="assets/asset-1-interior/05-habitacion-azul-ventana.jpg" alt="Recámara con ventana" loading="lazy" /><figcaption>Recámara con ventana</figcaption></figure>
-          </div>
-        </div>
-      </section>
-
-      <!-- ================= RECORRIDO EN VIDEO ================= -->
-      <section class="navy" id="recorrido">
-        <div class="wrap">
-          <div class="sec-head reveal">
-            <hr class="gold-rule" />
-            <h2>Recorrido en video</h2>
-            <p class="sec-sub">La bahía, las albercas, el jacuzzi, la palapa y los jardines de Residencial Astoria, tal como son.</p>
-          </div>
-          <div class="video-grid">
-            <div class="video-card reveal">
-              <video controls preload="none" poster="assets/hero-alberca-principal.jpg" playsinline>
-                <source src="assets/asset-2-exterior/video-exterior-astoria-landing.mp4" type="video/mp4" />
-                Tu navegador no puede reproducir este video.
-              </video>
-              <div class="v-cap">
-                <h3>Exterior y áreas comunes</h3>
-                <p>Recorrido de 48 segundos por la bahía, la alberca, el jacuzzi, la palapa, la terraza y los jardines.</p>
-              </div>
-            </div>
-            <div class="video-card reveal">
-              <video controls preload="none" poster="assets/poster-video-areas-comunes.jpg" playsinline>
-                <source src="assets/asset-2-exterior/video-areas-comunes-astoria.mp4" type="video/mp4" />
-                Tu navegador no puede reproducir este video.
-              </video>
-              <div class="v-cap">
-                <h3>Áreas comunes del condominio</h3>
-                <p>El recorrido completo por las áreas comunes de Astoria Residences.</p>
-              </div>
-            </div>
           </div>
         </div>
       </section>
@@ -447,6 +451,7 @@
             <h3>Explora</h3>
             <nav aria-label="Enlaces del pie de página">
               <a href="#suite">La Suite</a>
+          <a href="#recorrido">Recorrido en video</a>
           <a href="#opciones">Otras opciones</a>
               <a href="#galeria">Galería</a>
               <a href="#tarifas">Tarifas</a>
