@@ -131,7 +131,7 @@
 
       /* ============ Hero ============ */
       .hero {
-        position: relative; min-height: 100svh; display: flex; align-items: flex-end;
+        position: relative; min-height: min(84svh, 780px); display: flex; align-items: flex-end;
         color: #fff; overflow: hidden; background: var(--navy);
       }
       .hero-media { position: absolute; inset: 0; }
@@ -140,7 +140,7 @@
         content: ""; position: absolute; inset: 0;
         background: linear-gradient(180deg, rgba(7,26,33,.34) 0%, rgba(7,26,33,.05) 38%, rgba(7,26,33,.78) 100%);
       }
-      .hero-in { position: relative; z-index: 2; padding: 9.5rem 0 4.2rem; width: min(1180px, 100% - 2.5rem); margin-inline: auto; }
+      .hero-in { position: relative; z-index: 2; padding: 7.5rem 0 3.6rem; width: min(1180px, 100% - 2.5rem); margin-inline: auto; }
       .hero-eyebrow { letter-spacing: .34em; text-transform: uppercase; font-size: .8rem; font-weight: 500; color: var(--gold-soft); margin-bottom: 1rem; }
       .hero h1 { font-size: clamp(2.7rem, 8vw, 5.2rem); letter-spacing: .01em; margin-bottom: .4rem; text-shadow: 0 2px 30px rgba(0,0,0,.35); }
       .hero .hero-suite { font-family: "Marcellus", Georgia, serif; font-size: clamp(1.35rem, 3.4vw, 2rem); color: #ffe9bd; margin-bottom: 1rem; }
@@ -208,10 +208,11 @@
       .lb-next { right: .8rem; top: 50%; transform: translateY(-50%); }
 
       /* ============ Video ============ */
-      .video-grid { display: grid; gap: 1.6rem; }
+      .video-grid { display: grid; gap: 1.6rem; max-width: 1060px; margin-inline: auto; }
       @media (min-width: 920px) { .video-grid { grid-template-columns: 1.5fr 1fr; align-items: start; } }
       .video-card { background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.16); border-radius: var(--radius); overflow: hidden; }
       .video-card video { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: #000; }
+      .video-card video.v-vertical { width: auto; max-width: 100%; height: min(520px, 74svh); aspect-ratio: 9 / 16; margin-inline: auto; display: block; }
       .video-card .v-cap { padding: 1rem 1.2rem 1.2rem; }
       .video-card h3 { font-size: 1.25rem; margin-bottom: .25rem; }
       .video-card p { margin: 0; color: #c8d6d2; font-size: .98rem; }
